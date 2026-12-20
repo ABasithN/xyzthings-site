@@ -1,27 +1,21 @@
-# xyzthings — wristclock launch site
+# xyzthings website
 
-A deliberately simple, four-screen landing page for the first xyzthings product.
+A minimal four-screen landing page:
 
-## The four screens
+1. Brand logo and exact tagline.
+2. About xyzthings.
+3. Our first find, Wristclock, with a collage of six original photographs.
+4. Reach us.
 
-1. Brand — supplied xyzthings logo and exact brand tagline.
-2. About us — short Instagram-aligned brand story.
-3. Our first find — wristclock introduction, four supplied B&W images in a collage, and JodinskyLab design credit.
-4. Reach us — email and Instagram.
+## Replace the files on GitHub
 
-## Upload to GitHub Pages
+Upload `index.html`, `style.css`, `.nojekyll`, and the complete `assets` folder to the root of your GitHub Pages repository. Keep your existing `CNAME` file if your custom domain is already configured.
 
-1. Download and unzip `xyzthings-wristclock-site.zip`.
-2. In the `xyzthings-site` repository, choose **Add file → Upload files**.
-3. Upload `index.html`, `style.css`, `.nojekyll`, and the complete `assets` folder.
-4. Commit to `main`.
-5. Keep the existing `CNAME` file in the repository. It is not included in this package.
+## Notes
 
-## Design notes
-
-- Each section is designed to fit one viewport, with vertical scroll snapping.
-- No sticky header, repeated sign-offs, decorative vertical text, or extra sections.
-- The four supplied wristclock images are retained in black and white as AI-generated visual interpretations.
-- The supplied xyzthings vector wordmark is used as-is.
-- The product name is styled as `wrist` + *clock*; the logo retains its supplied `xyz` + *things* styling.
-- Contact details are retained from the previous website source. Update them in `index.html` if needed.
+- Each section is designed to occupy one viewport, with scroll snapping.
+- No repeated sign-offs, vertical decorative lines, sticky header, or extra sections.
+- The supplied xyzthings master logo artwork is used without redrawing it.
+- `xyz` + italic `things` is preserved in the logo artwork. The product name is styled as `wrist` + italic `clock`.
+- The six selected original Wristclock photos are kept in black and white for the editorial treatment.
+- Contact details are retained from the previous site: `xyzthings@icloud.com` and Instagram `@xyzthings.in`.
