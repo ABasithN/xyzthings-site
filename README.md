@@ -19,3 +19,6 @@ Upload `index.html`, `style.css`, `.nojekyll`, and the complete `assets` folder 
 - `xyz` + italic `things` is preserved in the logo artwork. The product name is styled as `wrist` + italic `clock`.
 - The six selected original Wristclock photos are kept in black and white for the editorial treatment.
 - Contact details are retained from the previous site: `xyzthings@icloud.com` and Instagram `@xyzthings.in`.
+
+
+Social sharing preview: `assets/xyzthings-social-preview.jpg` (1200 × 630). Open Graph and Twitter metadata are configured in `index.html`.
